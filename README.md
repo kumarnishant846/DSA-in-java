@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kumarnishant846/DSA-in-java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kumarnishant846/DSA-in-java/tree/master/2073-time-needed-to-buy-tickets) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/kumarnishant846/DSA-in-java/tree/master/2319-check-if-matrix-is-x-matrix) |
+| [3483-unique-3-digit-even-numbers](https://github.com/kumarnishant846/DSA-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/kumarnishant846/DSA-in-java/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/kumarnishant846/DSA-in-java/tree/master/0525-contiguous-array) |
 | [0705-design-hashset](https://github.com/kumarnishant846/DSA-in-java/tree/master/0705-design-hashset) |
+| [3483-unique-3-digit-even-numbers](https://github.com/kumarnishant846/DSA-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2487-remove-nodes-from-linked-list](https://github.com/kumarnishant846/DSA-in-java/tree/master/2487-remove-nodes-from-linked-list) |
+| [3483-unique-3-digit-even-numbers](https://github.com/kumarnishant846/DSA-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -264,4 +267,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/kumarnishant846/DSA-in-java/tree/master/0341-flatten-nested-list-iterator) |
+## Enumeration
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/kumarnishant846/DSA-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
