@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0341-flatten-nested-list-iterator](https://github.com/kumarnishant846/DSA-in-java/tree/master/0341-flatten-nested-list-iterator) |
 | [0622-design-circular-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/0622-design-circular-queue) |
 | [0705-design-hashset](https://github.com/kumarnishant846/DSA-in-java/tree/master/0705-design-hashset) |
+| [1670-design-front-middle-back-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/1670-design-front-middle-back-queue) |
 ## Array
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/kumarnishant846/DSA-in-java/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/kumarnishant846/DSA-in-java/tree/master/0907-sum-of-subarray-minimums) |
 | [0934-shortest-bridge](https://github.com/kumarnishant846/DSA-in-java/tree/master/0934-shortest-bridge) |
+| [1670-design-front-middle-back-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/1670-design-front-middle-back-queue) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kumarnishant846/DSA-in-java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kumarnishant846/DSA-in-java/tree/master/2073-time-needed-to-buy-tickets) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/kumarnishant846/DSA-in-java/tree/master/2319-check-if-matrix-is-x-matrix) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/kumarnishant846/DSA-in-java/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/0622-design-circular-queue) |
 | [0936-stamping-the-sequence](https://github.com/kumarnishant846/DSA-in-java/tree/master/0936-stamping-the-sequence) |
+| [1670-design-front-middle-back-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/1670-design-front-middle-back-queue) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kumarnishant846/DSA-in-java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kumarnishant846/DSA-in-java/tree/master/2073-time-needed-to-buy-tickets) |
 ## Hash Table
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/0622-design-circular-queue) |
 | [0705-design-hashset](https://github.com/kumarnishant846/DSA-in-java/tree/master/0705-design-hashset) |
 | [1367-linked-list-in-binary-tree](https://github.com/kumarnishant846/DSA-in-java/tree/master/1367-linked-list-in-binary-tree) |
+| [1670-design-front-middle-back-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/1670-design-front-middle-back-queue) |
 | [2487-remove-nodes-from-linked-list](https://github.com/kumarnishant846/DSA-in-java/tree/master/2487-remove-nodes-from-linked-list) |
 ## Tree
 |  |
@@ -271,4 +275,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/kumarnishant846/DSA-in-java/tree/master/3483-unique-3-digit-even-numbers) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/1670-design-front-middle-back-queue) |
+## Data Stream
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/kumarnishant846/DSA-in-java/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
